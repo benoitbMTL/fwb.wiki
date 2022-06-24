@@ -1,5 +1,5 @@
 # Welcome to the fwb wiki!
 
-Insall DVWA
+[Setup DVWA](https://github.com/benoitbMTL/fwb/wiki/Setup-DVWA)
 Install FortiWeb
 Demo MAchine Learning
